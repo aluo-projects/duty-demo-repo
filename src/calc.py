@@ -8,4 +8,4 @@ undefined-name typo, fix it in the sandbox, re-run green, and report.
 
 def add(a, b):
     totl = a + b
-    return total
+    return totl
